@@ -1,0 +1,16 @@
+{
+  "name": "CommerceOS",
+  "short_name": "CommerceOS",
+  "description": "The AI-native operating system for modern commerce.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#05060A",
+  "theme_color": "#05060A",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
